@@ -1,0 +1,8 @@
+Roses are red
+Violets are blue
+RISC-V is open
+And so are you
+Pipelines are deep
+Registers are fast
+Learn the basics now
+And the knowledge will last
